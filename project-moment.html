@@ -243,6 +243,27 @@
         }
       }
 
+      .project-actions {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn-secondary {
+        display: inline-block;
+        padding: 12px 24px;
+        border: 1px solid var(--accent);
+        color: var(--accent);
+        font-weight: 600;
+        border-radius: 999px;
+      }
+
+      .btn-secondary:hover,
+      .btn-secondary:focus-visible {
+        background: rgba(160, 172, 255, 0.12);
+      }
+
       .btn-primary {
         display: inline-block;
         padding: 12px 24px;
@@ -360,21 +381,30 @@
             <span class="meta-tag">Privacy-First</span>
           </div>
           <p style="max-width: 800px; margin: 0 auto 32px">
-            A privacy-first messaging platform where rooms expire on a timer or
-            group vote. SignalR keeps conversations instant while in-memory
-            storage, rate limiting, and democratic shutdown flows guarantee
-            every discussion disappears without a trace.
+            Moment offers account-free chat and video rooms that expire on a
+            timer or close by participant vote. It uses ASP.NET Core and
+            SignalR for real-time messaging and presence, with WebRTC for calls.
           </p>
-          <a
-            href="https://github.com/Collin-1/Moment"
-            target="_blank"
-            class="btn-primary"
-            >View Repository</a
-          >
+          <div class="project-actions">
+            <a
+              href="https://moment-uvdz.onrender.com/"
+              target="_blank"
+              rel="noopener"
+              class="btn-primary"
+              >View live site</a
+            >
+            <a
+              href="https://github.com/Collin-1/Moment"
+              target="_blank"
+              rel="noopener"
+              class="btn-secondary"
+              >View Repository</a
+            >
+          </div>
 
           <img
-            src="moment/moment-uvdz.onrender.com_.png"
-            alt="Moment Home Page"
+            src="moment/current-home.webp"
+            alt="Moment homepage with the sky hero and chat and video buttons"
             class="hero-image"
           />
         </section>
@@ -386,17 +416,15 @@
             <div class="feature-card">
               <h3>Ephemeral by Design</h3>
               <p>
-                Every room is temporary. Whether triggered by a pre-set timer or
-                a democratic vote by participants, once a room is closed, all
-                data is wiped from memory. No logs, no history, no trace.
+                Every room is temporary. Chat messages are held in memory for
+                the life of the room. A timer or majority vote ends the room.
               </p>
             </div>
             <div class="feature-card">
               <h3>Real-Time Communication</h3>
               <p>
-                Built with SignalR on .NET 9, Moment delivers instant message
-                delivery and presence updates. The architecture ensures low
-                latency even as users join and leave rapidly.
+                SignalR on .NET 9 handles messages and presence updates.
+                Participants can also opt into WebRTC voice and video calls.
               </p>
             </div>
             <div class="feature-card">
@@ -410,9 +438,9 @@
             <div class="feature-card">
               <h3>Security & Privacy</h3>
               <p>
-                With in-memory storage, data never touches a persistent disk.
-                Rate limiting protects against abuse, ensuring the platform
-                remains a safe space for genuine ephemeral conversations.
+                Moment requires no account and keeps chat history in memory.
+                A unanimous vote lets participants save a transcript to their
+                own device.
               </p>
             </div>
           </div>
@@ -424,29 +452,22 @@
           <div class="gallery-grid">
             <div class="gallery-item">
               <img
-                src="moment/moment-uvdz.onrender.com_Room_Create.png"
-                alt="Create Room"
+                src="moment/current-chat.webp"
+                alt="Create a temporary room"
                 loading="lazy"
               />
             </div>
             <div class="gallery-item">
               <img
-                src="moment/moment-uvdz.onrender.com_Room_Join.png"
-                alt="Join Room"
+                src="moment/current-join.webp"
+                alt="Join a room with a code"
                 loading="lazy"
               />
             </div>
             <div class="gallery-item">
               <img
-                src="moment/moment-uvdz.onrender.com_Room_roomCode=ERJZVN.png"
-                alt="Active Chat Room"
-                loading="lazy"
-              />
-            </div>
-            <div class="gallery-item">
-              <img
-                src="moment/moment-uvdz.onrender.com_Room_SelectDisplay_roomCode=ERJZVN.png"
-                alt="Select Display Name"
+                src="moment/current-about.webp"
+                alt="Moment privacy and room lifecycle information"
                 loading="lazy"
               />
             </div>
