@@ -246,6 +246,27 @@
         }
       }
 
+      .project-actions {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn-secondary {
+        display: inline-block;
+        padding: 12px 24px;
+        border: 1px solid var(--accent);
+        color: var(--accent);
+        font-weight: 600;
+        border-radius: 999px;
+      }
+
+      .btn-secondary:hover,
+      .btn-secondary:focus-visible {
+        background: rgba(160, 172, 255, 0.12);
+      }
+
       .btn-primary {
         display: inline-block;
         padding: 12px 24px;
@@ -382,16 +403,31 @@
             decoupled data access, and FluentValidation for strict data
             integrity.
           </p>
-          <a
-            href="https://github.com/Collin-1/FutureV"
-            target="_blank"
-            class="btn-primary"
-            >View Repository</a
-          >
+          <p style="max-width: 720px; margin: 0 auto 24px">
+            The Azure demo showcases the storefront with static catalog data and
+            a local inquiry confirmation. The repository contains the ASP.NET
+            Core application and its PostgreSQL backend.
+          </p>
+          <div class="project-actions">
+            <a
+              href="https://orange-pebble-00802570f.4.azurestaticapps.net/"
+              target="_blank"
+              rel="noopener"
+              class="btn-primary"
+              >View Live Demo</a
+            >
+            <a
+              href="https://github.com/Collin-1/FutureV"
+              target="_blank"
+              rel="noopener"
+              class="btn-secondary"
+              >View Repository</a
+            >
+          </div>
 
           <img
-            src="futurev/futurev.onrender.com_.png"
-            alt="FutureV Home Page"
+            src="futurev/azure-home.webp"
+            alt="FutureV Azure demo homepage with the cinematic hero"
             class="hero-image"
           />
         </section>
@@ -463,22 +499,42 @@
 
         <!-- Gallery -->
         <section>
-          <h2>Interface Gallery</h2>
+          <h2>Storefront Demo</h2>
           <div class="gallery-grid">
             <div class="gallery-item">
               <img
-                src="futurev/futurev.onrender.com_discover.png"
+                src="futurev/azure-design.webp"
                 alt="Discover Page"
                 loading="lazy"
               />
             </div>
             <div class="gallery-item">
               <img
-                src="futurev/futurev.onrender.com_catalog (1).png"
+                src="futurev/azure-catalog.webp"
                 alt="Vehicle Catalog"
                 loading="lazy"
               />
             </div>
+            <div class="gallery-item">
+              <img
+                src="futurev/azure-vehicle.webp"
+                alt="Vehicle detail page with photos and specifications"
+                loading="lazy"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="futurev/azure-contact.webp"
+                alt="Contact page with the prototype inquiry form"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Fleet Admin</h2>
+          <div class="gallery-grid">
             <div class="gallery-item">
               <img
                 src="futurev/futurev.onrender.com_cars.png"
@@ -490,13 +546,6 @@
               <img
                 src="futurev/futurev.onrender.com_cars_edit_1.png"
                 alt="Edit Vehicle Interface"
-                loading="lazy"
-              />
-            </div>
-            <div class="gallery-item">
-              <img
-                src="futurev/futurev.onrender.com_home_contact.png"
-                alt="Contact Page"
                 loading="lazy"
               />
             </div>
